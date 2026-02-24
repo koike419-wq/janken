@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>じゃんけんアプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>じゃんけん</h1>
+
+    <div class="scoreboard">
+      <div class="score">
+        <span class="label">あなた</span>
+        <span id="player-score" class="value">0</span>
+      </div>
+      <div class="score">
+        <span class="label">引き分け</span>
+        <span id="draw-score" class="value">0</span>
+      </div>
+      <div class="score">
+        <span class="label">コンピュータ</span>
+        <span id="computer-score" class="value">0</span>
+      </div>
+    </div>
+
+    <div class="hands">
+      <div class="hand" id="player-hand">?</div>
+      <div class="vs">VS</div>
+      <div class="hand" id="computer-hand">?</div>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <div class="buttons">
+      <button class="choice-btn" data-choice="rock">
+        <span class="emoji">&#x270A;</span>
+        <span>グー</span>
+      </button>
+      <button class="choice-btn" data-choice="scissors">
+        <span class="emoji">&#x270C;</span>
+        <span>チョキ</span>
+      </button>
+      <button class="choice-btn" data-choice="paper">
+        <span class="emoji">&#x1F590;</span>
+        <span>パー</span>
+      </button>
+    </div>
+
+    <button id="reset-btn" class="reset-btn">リセット</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
